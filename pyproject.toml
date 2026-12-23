@@ -63,7 +63,9 @@ dev = [
     "mypy>=1.19.1",
     "pre-commit>=4.5.1",
     "ruff>=0.14.10",
-    "mkdocs-material>=9.6.9",
+    "ghp-import>=2.1.0",
+    "mkdocstrings[python]>=1.0.8",
+    "zensical>=0.1.0",
     "markdown-exec>=1.10.2",
 ]
 
